@@ -1,0 +1,60 @@
+Create a single-file website named index.html for a GitHub repository (ready to publish with GitHub Pages) for "QuickFix Mobiles", an imaginary mobile repair shop.
+
+CONTEXT & CONTENT
+- Audience: students and families nearby
+- Purpose: show services and help customers visit the shop
+- Hero line: "Your phone, fixed the same day"
+- Main button: "See Our Services" (smoothly scrolls to #services)
+- Services (cards):
+  1. Screen replacement — Rs. 1500
+  2. Battery change — Rs. 800
+  3. Charging port repair — Rs. 500
+  4. Software update — Rs. 300
+- Hours: Open every day, 10 AM to 8 PM
+- Do not invent reviews, clients, addresses, phone numbers, or facts. For any missing detail, use "Add details here".
+- No login, payment, or forms that collect personal data.
+
+SECTIONS (IN THIS EXACT ORDER, EACH PRECEDED BY AN HTML COMMENT LIKE <!-- HERO SECTION -->)
+1. <!-- HEADER SECTION --> Header with brand name and navigation menu links
+2. <!-- HERO SECTION --> Hero with "Your phone, fixed the same day" and "See Our Services" button
+3. <!-- ABOUT SECTION --> Short beginner-friendly about section
+4. <!-- SERVICES SECTION --> Service cards in a responsive grid
+5. <!-- OPENING HOURS SECTION --> Hours + live status badge showing "Open now" or "Closed" based on the user's local clock
+6. <!-- FAQ SECTION --> 3 FAQs using native <details>/<summary> or accessible click-to-open accordions
+7. <!-- CONTACT SECTION --> Visit/contact details using "Add details here" where missing
+8. <!-- FOOTER SECTION --> Simple footer
+
+GITHUB & CODE RULES
+- Output ONE complete file named index.html using plain HTML, CSS, and JavaScript only (no frameworks, libraries, CDNs, or external files).
+- Use emojis instead of image files.
+- Responsive layout that works cleanly on mobile and laptop.
+- Buttons must use --accent-color with white text.
+- Smooth scrolling on menu and CTA clicks.
+- Sections fade in and move up on scroll using IntersectionObserver; cards lift on hover using CSS variables.
+- Put this exact block at the top of <style> and use its CSS variables everywhere in the stylesheet:
+
+/* EDIT ZONE 1: COLOURS AND FONTS */
+:root {
+  --main-color: #1E3A8A;
+  --background-color: #F1F5F9;
+  --accent-color: #C2410C;
+  --text-color: #1F2937;
+  --heading-font: "Trebuchet MS", sans-serif;
+  --body-font: Verdana, sans-serif;
+  --corner: 12px;
+
+  /* EDIT ZONE 2: ANIMATION */
+  --fade-time: 0.8s;
+  --fade-distance: 40px;
+  --hover-time: 0.3s;
+  --hover-lift: -8px;
+}
+
+- Put this exact block at the top of <script> and use it for the live Open now / Closed check and scroll-fade threshold:
+
+// EDIT ZONE 3: SETTINGS
+const FADE_START = 0.2;
+const OPEN_HOUR = 10;
+const CLOSE_HOUR = 20;
+
+Also include a 3-line note at the end explaining how to upload index.html to GitHub and enable GitHub Pages so it opens as a live site.
